@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cattedrale di Santa Maria Assunta — Foggia</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="dot"></span>
+      <span class="title">Cattedrale di Santa Maria Assunta</span>
+      <span class="subtitle">Foggia</span>
+    </div>
+  </header>
+
+  <main class="layout">
+    <section class="left">
+      <div class="media-card">
+        <div id="mediaStage" class="media-stage" aria-label="Spazio multimediale">
+          <button id="heroButton" class="hero-button" aria-label="Apri video">
+            <img id="heroImage" src="ct+.jpg" alt="Cattedrale - immagine principale" />
+            <span class="hint">Clicca sull’immagine per aprire il video</span>
+          </button>
+        </div>
+
+        <nav class="toolbar" aria-label="Azioni multimediali">
+          <button class="tool" data-mode="immagini" title="Immagini">
+            <span class="icon" aria-hidden="true">🖼️</span>
+            <span class="label">Immagini</span>
+          </button>
+          <button class="tool" data-mode="mappa" title="Mappa">
+            <span class="icon" aria-hidden="true">🗺️</span>
+            <span class="label">Mappa</span>
+          </button>
+          <button class="tool" data-mode="video" title="Video">
+            <span class="icon" aria-hidden="true">▶️</span>
+            <span class="label">Video</span>
+          </button>
+          <button class="tool" data-mode="3d" title="3D">
+            <span class="icon" aria-hidden="true">🧊</span>
+            <span class="label">3D</span>
+          </button>
+          <button class="tool" data-mode="approfondimento" title="Approfondimento">
+            <span class="icon" aria-hidden="true">📚</span>
+            <span class="label">Approfondimento</span>
+          </button>
+        </nav>
+      </div>
+    </section>
+
+    <section class="right">
+      <article class="text-card">
+        <h1 class="h1">La Cattedrale</h1>
+        <div id="textArea" class="text">
+          <p>
+            La Cattedrale di Santa Maria Assunta di Foggia è un monumento simbolo della città, nato nell’XI secolo
+            attorno al culto della Madonna Iconavetere. La sua cripta normanna, voluta da Roberto il Guiscardo,
+            custodisce uno dei più importanti spazi medievali della Puglia. Nel corso dei secoli l’edificio ha integrato
+            elementi romanici, interventi svevi e una profonda ricostruzione barocca dopo il terremoto del 1731.
+            Segnata da distruzioni, guerre e restauri, la Cattedrale resta il cuore storico, artistico e spirituale di Foggia.
+          </p>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>Web app pronta per GitHub Pages</span>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
